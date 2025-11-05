@@ -1,0 +1,30 @@
+[
+    {
+        "id": "user_6909c2095db59",
+        "name": "Our freinds",
+        "email": "mehuldhrana@gmail.com",
+        "password": "$2y$10$zTfPRpCk7IDhQGjAby3rt.fwowHkH3Lal\/D7B4oNbd\/i38h9UPxRS"
+    },
+    {
+        "id": "user_6909c2720d58f",
+        "name": "Jarvis",
+        "email": "jarvis@gmail.com",
+        "password": "$2y$10$hohyr32\/Dg\/PyRrMNCubhei4I64RBIM47FMCcl\/sku5KvT\/mKb\/ge"
+    },
+    {
+        "id": "user_6909c74fc3cb7",
+        "name": "newr",
+        "email": "cnmxdxds@gmail.com",
+        "password": "$2y$10$rxjem5mZJ\/weZmgBRhqRyubB.W4WV8ANDXJzP3LRvO76oo4HhD2DK",
+        "profile_pic_url": "uploads\/default.png",
+        "wallpaper": "default"
+    },
+    {
+        "id": "user_6909cb4889459",
+        "name": "Our freinds",
+        "email": "frd@gmail.com",
+        "password": "$2y$10$kv.FpAzXbI.oOXehJncdGed48Af4tHBX.ESxw9IWRQ2mGKRGME\/2q",
+        "profile_pic_url": "uploads\/175b7731aec23c7ea44da82bc11b690899a83d18e9998e96b04c342a1f5bbe81.jpg",
+        "wallpaper": "https:\/\/www.toptal.com\/designers\/subtlepatterns\/uploads\/prism.png"
+    }
+]
